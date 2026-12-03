@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="BLACKOUT Energy Drink. Apaga el cansancio. Enciende tu poder.">
+  <title>BLACKOUT | Energy Drink</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header" id="inicio">
+    <a href="#inicio" class="logo">
+    <img src="assets/logo/blackout-logo.png" alt="BLACKOUT Energy Drink">
+  </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav">
+  <a href="#producto">PRODUCTO</a>
+  <a href="#coleccion">DISEÑOS</a>
+  <a href="#atletas">ATLETAS</a>
+</nav>
+    <a class="header-link" href="#producto">DESCUBRIR ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">ENERGY DRINK · BLACKOUT</p>
+        <h1>APAGA EL<br>CANSANCIO<span>.</span><br><em>ENCIENDE</em><br>TU PODER<span>.</span></h1>
+        <p class="lead">No es solo energía. Es actitud.</p>
+        <a class="button" href="#producto">DESCUBRE BLACKOUT <b>↘</b></a>
+      </div>
+     <div class="hero-art reveal" aria-label="Lata BLACKOUT Energy Drink">
+    <div class="glow"></div>
+    <div class="orbit"></div>
+
+    <img 
+        class="hero-can-image"
+        src="assets/producto/Blackout%20Energy%20Drink%20Can.png"
+        alt="Lata BLACKOUT Energy Drink"
+    >
+
+    <p>TU INSTINTO. TU ENERGÍA.</p>
+</div>
+      <span class="hero-count">01 <i>/ 04</i></span>
+      <a class="scroll" href="#producto">DESLIZA PARA DESCUBRIR ↓</a>
+    </section>
+
+   
+<section class="intro section" id="producto">
+    <p class="kicker reveal">01 / EL PRODUCTO</p>
+
+    <div class="two-col">
+        <div class="reveal">
+            <p class="eyebrow">ROMPE LA RUTINA</p>
+            <h2>LA ENERGÍA<br>TIENE <span>OTRA</span><br>ACTITUD.</h2>
+        </div>
+
+        <div class="intro-copy reveal">
+            <p>BLACKOUT es una marca de bebida energética con una identidad intensa, oscura y decidida. Una propuesta para quienes avanzan con determinación.</p>
+
+            <div class="flavor">
+                <i></i>
+                <div>
+                    <b>FRUTOS ROJOS NOCTURNOS Y GRANADA</b>
+                    <small>Perfil de sabor indicado en el diseño del envase.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="can-carousel reveal" id="can-carousel">
+        <button class="can-arrow" id="can-prev" aria-label="Lata anterior">←</button>
+
+        <div class="can-display">
+            <img id="can-image" src="assets/producto/Blackout%20serpiente.png" alt="BLACKOUT Serpiente">
+            <div class="can-info">
+                <span id="can-code">EDICIÓN V / 005</span>
+                <h3 id="can-name">SERPIENTE</h3>
+            </div>
+        </div>
+
+        <button class="can-arrow" id="can-next" aria-label="Siguiente lata">→</button>
+    </div>
+
+    <p class="can-counter" id="can-counter">05 / 05</p>
+</section>
+
+
+<section class="collection section" id="coleccion">
+    <p class="kicker reveal">02 / DESCUBRE TU INSTINTO</p>
+
+    <div class="section-heading reveal">
+        <div>
+            <p class="eyebrow">CINCO CRIATURAS. CINCO PERSONALIDADES.</p>
+            <h2>¿QUÉ INSTINTO<br><span>DOMINA EN TI?</span></h2>
+        </div>
+        <p>Responde el test y descubre qué criatura representa tu personalidad dentro del universo BLACKOUT.</p>
+    </div>
+
+    <!-- PANTALLA DE INICIO -->
+    <div class="quiz-container" id="quiz-start">
+        <p class="quiz-number">BLACKOUT PERSONALITY TEST / 001</p>
+        <h3>DESCUBRE TU<br>VERDADERA NATURALEZA.</h3>
+        <p>Cada decisión revela algo de ti. No lo pienses demasiado. Confía en tu instinto.</p>
+        <button class="quiz-button" id="start-quiz">DESCUBRIR MI INSTINTO ↗</button>
+        <small>7 PREGUNTAS / 5 RESULTADOS</small>
+    </div>
+
+    <!-- PANTALLA DE PREGUNTAS -->
+    <div class="quiz-container" id="quiz-game" hidden>
+        <div class="quiz-top">
+            <span id="question-counter">PREGUNTA 01 / 07</span>
+            <span id="question-progress">14%</span>
+        </div>
+
+        <div class="quiz-progress">
+            <div id="quiz-progress-bar"></div>
+        </div>
+
+        <p class="quiz-number">ELIGE TU RESPUESTA</p>
+        <h3 id="question-title">PREGUNTA DEL TEST</h3>
+
+        <div class="quiz-options" id="quiz-options"></div>
+    </div>
+
+    <!-- PANTALLA DE RESULTADO -->
+    <div class="quiz-container" id="quiz-result" hidden>
+        <p class="quiz-number">ANÁLISIS COMPLETADO / TU INSTINTO ES</p>
+        <h3 id="result-animal">S</h3>
+        <p id="result-description"></p>
+
+        <div class="result-product">
+            <span>BLACKOUT / TU EDICIÓN</span>
+            <h4 id="result-edition">W / PANTERA</h4>
+        </div>
+
+<img id="result-image" class="result-image" src="" alt="Resultado del quiz BLACKOUT">
+
+        <button class="quiz-button" id="restart-quiz">VOLVER A INTENTAR ↻</button>
+    </div>
+</section>
+
+
+   
+<section class="athletes section" id="atletas">
+
+    <p class="kicker reveal">03 / BLACKOUT ATHLETES</p>
+
+    <div class="section-heading reveal">
+        <div>
+            <p class="eyebrow">CINCO ATLETAS. CINCO IDENTIDADES.</p>
+            <h2>THE FACES<br><span>OF BLACKOUT.</span></h2>
+        </div>
+
+        <p>
+            Cinco atletas. Cinco disciplinas. Una misma identidad.
+            Conoce a quienes representan el espíritu competitivo de BLACKOUT.
+        </p>
+    </div>
+
+    
+<div class="athletes-grid">
+
+    <button class="athlete-card reveal" data-athlete="alejandro">
+        <div class="athlete-visual panther">
+            <span>🇲🇽 MÉXICO · 01</span>
+            <div class="athlete-card-name">
+                <h3>ALEJANDRO SANTOS</h3>
+                <strong>PANTERA</strong>
+            </div>
+        </div>
+        <div class="athlete-info">
+    <p>BOXEO</p>
+    <span>↗</span>
+</div>
+    </button>
+
+    <button class="athlete-card reveal" data-athlete="sabrina">
+        <div class="athlete-visual snake">
+            <span>🇲🇽 MÉXICO · 02</span>
+            <div class="athlete-card-name">
+                <h3>SABRINA CRUZ</h3>
+                <strong>SERPIENTE</strong>
+            </div>
+        </div>
+        <div class="athlete-info">
+    <p>BMX FREESTYLE</p>
+    <span>↗</span>
+</div>
+    </button>
+
+    <button class="athlete-card reveal" data-athlete="rafael">
+        <div class="athlete-visual scorpion">
+            <span>🇧🇷 BRASIL · 03</span>
+            <div class="athlete-card-name">
+                <h3>RAFAEL COSTA</h3>
+                <strong>ALACRÁN</strong>
+            </div>
+        </div>
+       <div class="athlete-info">
+    <p>MOTOCROSS</p>
+    <span>↗</span>
+</div>
+    </button>
+
+    <button class="athlete-card reveal" data-athlete="chloe">
+        <div class="athlete-visual spider">
+            <span>🇺🇸 ESTADOS UNIDOS · 04</span>
+            <div class="athlete-card-name">
+                <h3>CHLOE BLAKE</h3>
+                <strong>ARAÑA</strong>
+            </div>
+        </div>
+       <div class="athlete-info">
+    <p>PARKOUR</p>
+    <span>↗</span>
+</div>
+    </button>
+
+    <button class="athlete-card reveal" data-athlete="jack">
+        <div class="athlete-visual raven">
+            <span>🇦🇺 AUSTRALIA · 05</span>
+            <div class="athlete-card-name">
+                <h3>JACK HARRISON</h3>
+                <strong>CUERVO</strong>
+            </div>
+        </div>
+       <div class="athlete-info">
+    <p>SKATEBOARDING</p>
+    <span>↗</span>
+</div>
+    </button>
+
+</div>
+
+
+    <p class="athletes-note">SELECCIONA A TU ATLETA / DESCUBRE SU HISTORIA ↗</p>
+
+    <div class="athlete-profile" id="athlete-profile" hidden>
+        <button class="profile-back" id="profile-back">← VOLVER AL EQUIPO</button>
+        <div id="athlete-profile-content"></div>
+    </div>
+
+</section>
+
+  </main>
+
+  <footer class="footer" id="redes">
+    <a class="footer-logo" href="#inicio">BLACKOUT<span>.</span></a>
+    <p>APAGA EL CANSANCIO. ENCIENDE TU PODER.</p>
+    <div><small>© <span id="year"></span> BLACKOUT ENERGY DRINK</small><a href="#inicio">VOLVER ARRIBA ↑</a></div>
+  </footer>
+</body>
+</html>
